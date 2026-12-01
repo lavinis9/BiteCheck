@@ -1,4 +1,5 @@
 #include <iostream>
+#include <vector>
 #include <windows.h>
 #include <limits>
 
@@ -363,7 +364,7 @@ int main()
             else
             {
                 // ALLAZEI O XRONOS
-                for (int j = 0; j < (11 * sizeof(sir)) / 4; j++)
+                for (int j = 0; j < 11; j++)
                 {
                     if (st.wYear == sir[j] && D.get_year() == st.wYear + 1)
                     {
@@ -396,7 +397,6 @@ int main()
                     else
                     {
                         continue;
-                        cout << "Eisai Kala Locontre" << endl;
                     }
                 }
             }
@@ -503,7 +503,7 @@ int main()
             else
             {
                 // ALLAZEI O XRONOS
-                for (int j = 0; j < (11 * sizeof(sir)) / 4; j++)
+                for (int j = 0; j < 11; j++)
                 {
                     if (st.wYear == sir[j] && D.get_year() == st.wYear + 1)
                     {
@@ -535,7 +535,6 @@ int main()
                     }
                     else
                     {
-                        cout << "Eisai Kala" << endl;
                         continue;
                     }
                 }
