@@ -1,9 +1,6 @@
 #include <iostream>
 #include <vector>
 #include <windows.h>
-#include <unordered_map>
-
-#define plithos_etwn 18
 
 using namespace std;
 
