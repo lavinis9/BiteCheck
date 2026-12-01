@@ -1,6 +1,7 @@
 #include <iostream>
 #include <vector>
 #include <windows.h>
+#include <limits>
 
 using namespace std;
 
@@ -39,7 +40,7 @@ public:
 // Kommati Sunarthsewn
 int eisodos_meras1(int da)
 {
-    while (da < 1 || da > 31)
+    while (cin.fail() || da < 1 || da > 31)
     {
         if (cin.fail())
         {
@@ -57,7 +58,7 @@ int eisodos_meras1(int da)
 //
 int eisodos_meras2(int da)
 {
-    while (da < 1 || da > 29)
+    while (cin.fail() || da < 1 || da > 29)
     {
         if (cin.fail())
         {
@@ -75,7 +76,7 @@ int eisodos_meras2(int da)
 //
 int eisodos_meras3(int da)
 {
-    while (da < 1 || da > 30)
+    while (cin.fail() || da < 1 || da > 30)
     {
         if (cin.fail())
         {
@@ -93,7 +94,7 @@ int eisodos_meras3(int da)
 //
 int eisodos_meras4(int da)
 {
-    while (da < 1 || da > 28)
+    while (cin.fail() || da < 1 || da > 28)
     {
         if (cin.fail())
         {
@@ -135,13 +136,13 @@ string krathma()
 }
 //
 //
-void vectorilos(string ch)
+void vectorilos(string *ch)
 {
-    if (ch == "N")
+    if (*ch == "N")
     {
         cout << "Ntaxei Sir" << endl;
     }
-    else
+    else if (*ch == "O")
     {
         cout << "Paw Sto Vector Twn Antikeimenwn Kai Diagrafw Me Erease To D" << endl;
     }
@@ -162,7 +163,7 @@ int main()
         cout << "Vale Xrono Prointos" << endl;
         cout << "----------------------" << endl;
         cin >> year;
-        if (year == 2028 || year == 2032 || 2036)
+        if (year == 2028 || year == 2032 || year == 2036)
         {
             // ANAFERWMAI STA DYSEKTA ETH
             if (month == 2)
@@ -269,14 +270,19 @@ int main()
                 diafora = D.get_day() - st.wDay;
                 if (st.wMonth == D.get_month())
                 {
-                    if (diafora <= 2)
+                    if (diafora == 2)
                     {
+                        cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
-                        vectorilos(ch);
+                        vectorilos(&ch);
+                    }
+                    else if (diafora > 2)
+                    {
+                        cout << "Ayto To Proion Einai Komple Exeis Xrono Akomh Na To Katanwlwseis " << endl;
                     }
                     else
                     {
-                        cout << "Ayto To Proion Einai Komple Exeis Xrono Akomh Na To Katanwlwseis " << endl;
+                        cout << "Prepei Na To Vgazw To Proion Me Erease Apo To Vector" << endl;
                     }
                 }
                 else
@@ -288,19 +294,19 @@ int main()
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 31 && D.get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 31 && D.get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else
                         {
@@ -314,19 +320,19 @@ int main()
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 30 && D.get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 30 && D.get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else
                         {
@@ -340,13 +346,13 @@ int main()
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 28 && D.get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else
                         {
@@ -368,19 +374,19 @@ int main()
                             {
                                 cout << "Mpratani Mou Lhgei" << endl;
                                 string ch = krathma();
-                                vectorilos(ch);
+                                vectorilos(&ch);
                             }
                             else if (st.wDay == 31 && D.get_day() == 1)
                             {
                                 cout << "Mpratani Mou Lhgei" << endl;
                                 string ch = krathma();
-                                vectorilos(ch);
+                                vectorilos(&ch);
                             }
                             else if (st.wDay == 31 && D.get_day() == 2)
                             {
                                 cout << "Mpratani Mou Lhgei" << endl;
                                 string ch = krathma();
-                                vectorilos(ch);
+                                vectorilos(&ch);
                             }
                             else
                             {
@@ -390,8 +396,8 @@ int main()
                     }
                     else
                     {
-                        cout << "Eisai Kala Locontre" << endl;
                         continue;
+                        cout << "Eisai Kala Locontre" << endl;
                     }
                 }
             }
@@ -404,15 +410,19 @@ int main()
                 diafora = D.get_day() - st.wDay;
                 if (st.wMonth == D.get_month())
                 {
-                    if (diafora <= 2)
+                    if (diafora == 2)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
-                        vectorilos(ch);
+                        vectorilos(&ch);
+                    }
+                    else if (diafora > 2)
+                    {
+                        cout << "Ayto To Proion Einai Komple Exeis Xrono Akomh Na To Katanwlwseis " << endl;
                     }
                     else
                     {
-                        cout << "Ayto To Proion Einai Komple Exeis Xrono Akomh Na To Katanwlwseis " << endl;
+                        cout << "Prepei Na To Vgazw To Proion Me Erease Apo To Vector" << endl;
                     }
                 }
                 else
@@ -424,19 +434,19 @@ int main()
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 31 && D.get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 31 && D.get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else
                         {
@@ -450,19 +460,19 @@ int main()
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 30 && D.get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 30 && D.get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else
                         {
@@ -476,13 +486,13 @@ int main()
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else if (st.wDay == 29 && D.get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
-                            vectorilos(ch);
+                            vectorilos(&ch);
                         }
                         else
                         {
@@ -504,19 +514,19 @@ int main()
                             {
                                 cout << "Mpratani Mou Lhgei" << endl;
                                 string ch = krathma();
-                                vectorilos(ch);
+                                vectorilos(&ch);
                             }
                             else if (st.wDay == 31 && D.get_day() == 1)
                             {
                                 cout << "Mpratani Mou Lhgei" << endl;
                                 string ch = krathma();
-                                vectorilos(ch);
+                                vectorilos(&ch);
                             }
                             else if (st.wDay == 31 && D.get_day() == 2)
                             {
                                 cout << "Mpratani Mou Lhgei" << endl;
                                 string ch = krathma();
-                                vectorilos(ch);
+                                vectorilos(&ch);
                             }
                             else
                             {
