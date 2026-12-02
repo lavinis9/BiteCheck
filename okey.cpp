@@ -370,81 +370,16 @@ int main()
                     cout << "Eisai Kample Mprokoloko" << endl;
                 }
             }
-        }
-        else if (st.wYear > D.get_year())
-        {
-            cout << "Mpro Exei Lhksei" << endl;
-            string ch = krathma();
-            vectorilos(&ch);
-        }
-        else if (D.get_year() == st.wYear + 1)
-        {
-            if ((st.wMonth == 12) && D.get_month() == 1)
+            else if (st.wYear > D.get_year())
             {
-                if (st.wDay == 30 && D.get_day() == 1)
-                {
-                    cout << "Mpratani Mou Lhgei" << endl;
-                    string ch = krathma();
-                    vectorilos(&ch);
-                }
-                else if (st.wDay == 31 && D.get_day() == 1)
-                {
-                    cout << "Mpratani Mou Lhgei" << endl;
-                    string ch = krathma();
-                    vectorilos(&ch);
-                }
-                else if (st.wDay == 31 && D.get_day() == 2)
-                {
-                    cout << "Mpratani Mou Lhgei" << endl;
-                    string ch = krathma();
-                    vectorilos(&ch);
-                }
-                else
-                {
-                    cout << "Eisai Kala Loco" << endl;
-                }
+                cout << "Mpro Exei Lhksei" << endl;
+                string ch = krathma();
+                vectorilos(&ch);
             }
-            else
+            else if (D.get_year() == st.wYear + 1)
             {
-                cout << "Eisai Kala" << endl;
-            }
-        }
-        else if (D.get_year() > st.wYear + 1)
-        {
-            cout << "Mplant Eisai Polu Komple" << endl;
-        }
-    }
-    else
-    {
-        cout << "Den Exei Erthei Akomh To Etos Lhjhs Tou Proiontos Eisai Kala Alani" << endl;
-        if (st.wYear == D.get_year())
-        {
-            diafora = D.get_day() - st.wDay;
-            if (st.wMonth == D.get_month())
-            {
-                if (diafora == 2)
+                if ((st.wMonth == 12) && D.get_month() == 1)
                 {
-                    cout << "Mpratani Mou Lhgei" << endl;
-                    string ch = krathma();
-                    vectorilos(&ch);
-                }
-                else if (diafora > 2)
-                {
-                    cout << "Ayto To Proion Einai Komple Exeis Xrono Akomh Na To Katanwlwseis " << endl;
-                }
-                else
-                {
-                    // Praktika Lew Ston Xrhsth Oti Exei Lhksei To Proion
-                    cout << "Exei Lhksei" << endl;
-                    string ch = krathma();
-                    vectorilos(&ch);
-                }
-            }
-            else
-            {
-                if ((st.wMonth == 1 || st.wMonth == 3 || st.wMonth == 5 || st.wMonth == 7 || st.wMonth == 8 || st.wMonth == 10) && D.get_month() == epomenos)
-                {
-                    cout << "Anaferomai Stous Mhnes Me 31 Meres " << endl;
                     if (st.wDay == 30 && D.get_day() == 1)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
@@ -465,69 +400,50 @@ int main()
                     }
                     else
                     {
-                        cout << "Eisai Kala" << endl;
-                    }
-                }
-                else if ((st.wMonth == 4 || st.wMonth == 6 || st.wMonth == 9 || st.wMonth == 11) && D.get_month() == epomenos)
-                {
-                    cout << "Anaferomai Stous Mhnes Me 30 Meres " << endl;
-                    if (st.wDay == 29 && D.get_day() == 1)
-                    {
-                        cout << "Mpratani Mou Lhgei" << endl;
-                        string ch = krathma();
-                        vectorilos(&ch);
-                    }
-                    else if (st.wDay == 30 && D.get_day() == 1)
-                    {
-                        cout << "Mpratani Mou Lhgei" << endl;
-                        string ch = krathma();
-                        vectorilos(&ch);
-                    }
-                    else if (st.wDay == 30 && D.get_day() == 2)
-                    {
-                        cout << "Mpratani Mou Lhgei" << endl;
-                        string ch = krathma();
-                        vectorilos(&ch);
-                    }
-                    else
-                    {
-                        cout << "Eisai Kala" << endl;
-                    }
-                }
-                else if ((st.wMonth == 2) && D.get_month() == epomenos)
-                {
-                    if (st.wDay == 28 && D.get_day() == 1)
-                    {
-                        cout << "Mpratani Mou Lhgei" << endl;
-                        string ch = krathma();
-                        vectorilos(&ch);
-                    }
-                    else if (st.wDay == 29 && D.get_day() == 2)
-                    {
-                        cout << "Mpratani Mou Lhgei" << endl;
-                        string ch = krathma();
-                        vectorilos(&ch);
-                    }
-                    else
-                    {
-                        cout << "Eisai Kala" << endl;
+                        cout << "Eisai Kala Loco" << endl;
                     }
                 }
                 else
                 {
-                    cout << "Eisai Kample Mprokoloko" << endl;
+                    cout << "Eisai Kala" << endl;
                 }
+            }
+            else if (D.get_year() > st.wYear + 1)
+            {
+                cout << "Mplant Eisai Polu Komple" << endl;
             }
         }
         else
         {
-            // ALLAZEI O XRONOS
-            for (int j = 0; j < 11; j++)
+            cout << "Den Exei Erthei Akomh To Etos Lhjhs Tou Proiontos Eisai Kala Alani" << endl;
+            if (st.wYear == D.get_year())
             {
-                if (st.wYear == sir[j] && D.get_year() == st.wYear + 1)
+                diafora = D.get_day() - st.wDay;
+                if (st.wMonth == D.get_month())
                 {
-                    if ((st.wMonth == 12) && D.get_month() == 1)
+                    if (diafora == 2)
                     {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        vectorilos(&ch);
+                    }
+                    else if (diafora > 2)
+                    {
+                        cout << "Ayto To Proion Einai Komple Exeis Xrono Akomh Na To Katanwlwseis " << endl;
+                    }
+                    else
+                    {
+                        // Praktika Lew Ston Xrhsth Oti Exei Lhksei To Proion
+                        cout << "Exei Lhksei" << endl;
+                        string ch = krathma();
+                        vectorilos(&ch);
+                    }
+                }
+                else
+                {
+                    if ((st.wMonth == 1 || st.wMonth == 3 || st.wMonth == 5 || st.wMonth == 7 || st.wMonth == 8 || st.wMonth == 10) && D.get_month() == epomenos)
+                    {
+                        cout << "Anaferomai Stous Mhnes Me 31 Meres " << endl;
                         if (st.wDay == 30 && D.get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
@@ -551,14 +467,106 @@ int main()
                             cout << "Eisai Kala" << endl;
                         }
                     }
+                    else if ((st.wMonth == 4 || st.wMonth == 6 || st.wMonth == 9 || st.wMonth == 11) && D.get_month() == epomenos)
+                    {
+                        cout << "Anaferomai Stous Mhnes Me 30 Meres " << endl;
+                        if (st.wDay == 29 && D.get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            vectorilos(&ch);
+                        }
+                        else if (st.wDay == 30 && D.get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            vectorilos(&ch);
+                        }
+                        else if (st.wDay == 30 && D.get_day() == 2)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            vectorilos(&ch);
+                        }
+                        else
+                        {
+                            cout << "Eisai Kala" << endl;
+                        }
+                    }
+                    else if ((st.wMonth == 2) && D.get_month() == epomenos)
+                    {
+                        if (st.wDay == 28 && D.get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            vectorilos(&ch);
+                        }
+                        else if (st.wDay == 29 && D.get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            vectorilos(&ch);
+                        }
+                        else if (st.wDay == 29 && D.get_day() == 2)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            vectorilos(&ch);
+                        }
+                        else
+                        {
+                            cout << "Eisai Kala" << endl;
+                        }
+                    }
+                    else
+                    {
+                        cout << "Eisai Kample Mprokoloko" << endl;
+                    }
+                }
+            }
+            else if (st.wYear > D.get_year())
+            {
+                cout << "Mpro Exei Lhksei" << endl;
+                string ch = krathma();
+                vectorilos(&ch);
+            }
+            else if (D.get_year() == st.wYear + 1)
+            {
+                if ((st.wMonth == 12) && D.get_month() == 1)
+                {
+                    if (st.wDay == 30 && D.get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        vectorilos(&ch);
+                    }
+                    else if (st.wDay == 31 && D.get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        vectorilos(&ch);
+                    }
+                    else if (st.wDay == 31 && D.get_day() == 2)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        vectorilos(&ch);
+                    }
+                    else
+                    {
+                        cout << "Eisai Kala Loco" << endl;
+                    }
                 }
                 else
                 {
-                    continue;
+                    cout << "Eisai Kala" << endl;
                 }
+            }
+            else if (D.get_year() > st.wYear + 1)
+            {
+                cout << "Mplant Eisai Polu Komple" << endl;
             }
         }
     }
-}
-return 0;
+    return 0;
 }
