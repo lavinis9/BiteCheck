@@ -1,5 +1,5 @@
 #include <iostream>
-#include <vector>
+#include <string>
 #include <windows.h>
 #include <limits>
 
@@ -261,7 +261,7 @@ int main()
         int sir[11] = {2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036};
         //
         //
-        if ((st.wYear != 2028 && D.get_year() != 2028) && (st.wYear != 2032 && D.get_year() != 2032) && (st.wYear != 2036 && D.get_year() != 2036)) // PREPEI NA TO TSEKARW META
+        if (D.get_year() != 2028 && D.get_year() != 2032 && D.get_year() != 2036) // PREPEI NA TO TSEKARW META
         {
             cout << "To Etos Tou Proiontos Den Einai Dysekto" << endl;
             cout << "----------------------" << endl;
@@ -282,10 +282,13 @@ int main()
                     }
                     else
                     {
-                        cout << "Prepei Na To Vgazw To Proion Me Erease Apo To Vector" << endl;
+                        //Praktika Lew Ston Xrhsth Oti Exei Lhksei To Proion
+                        cout << "Exei Lhksei" << endl;
+                        string ch = krathma();
+                        vectorilos(&ch);
                     }
                 }
-                else
+                else 
                 {
                     if ((st.wMonth == 1 || st.wMonth == 3 || st.wMonth == 5 || st.wMonth == 7 || st.wMonth == 8 || st.wMonth == 10) && D.get_month() == epomenos)
                     {
@@ -480,7 +483,6 @@ int main()
                     }
                     else if ((st.wMonth == 2) && D.get_month() == epomenos)
                     {
-                        // ARA TO ETOS DEN EINAI DISEKTO
                         if (st.wDay == 28 && D.get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
