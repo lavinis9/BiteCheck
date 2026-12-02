@@ -282,13 +282,13 @@ int main()
                     }
                     else
                     {
-                        //Praktika Lew Ston Xrhsth Oti Exei Lhksei To Proion
+                        // Praktika Lew Ston Xrhsth Oti Exei Lhksei To Proion
                         cout << "Exei Lhksei" << endl;
                         string ch = krathma();
                         vectorilos(&ch);
                     }
                 }
-                else 
+                else
                 {
                     if ((st.wMonth == 1 || st.wMonth == 3 || st.wMonth == 5 || st.wMonth == 7 || st.wMonth == 8 || st.wMonth == 10) && D.get_month() == epomenos)
                     {
@@ -362,7 +362,21 @@ int main()
                             cout << "Eisai Kala Loski" << endl;
                         }
                     }
+                    else
+                    {
+                        cout << "Eisai Kample Mprokoloko" << endl;
+                    }
                 }
+            }
+            else if (st.wYear > D.get_year())
+            {
+                cout << "Mpro Exei Lhksei" << endl;
+                string ch = krathma();
+                vectorilos(&ch);
+            }
+            else if (st.wYear + 1 < D.get_year())
+            {
+                cout << "Exeis Xrono " << endl;
             }
             else
             {
@@ -424,7 +438,10 @@ int main()
                     }
                     else
                     {
-                        cout << "Prepei Na To Vgazw To Proion Me Erease Apo To Vector" << endl;
+                        // Praktika Lew Ston Xrhsth Oti Exei Lhksei To Proion
+                        cout << "Exei Lhksei" << endl;
+                        string ch = krathma();
+                        vectorilos(&ch);
                     }
                 }
                 else
@@ -499,6 +516,10 @@ int main()
                         {
                             cout << "Eisai Kala" << endl;
                         }
+                    }
+                    else
+                    {
+                        cout << "Eisai Kample Mprokoloko" << endl;
                     }
                 }
             }
