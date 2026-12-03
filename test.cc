@@ -3,6 +3,8 @@
 #include <limits>
 #include <vector>
 #include <windows.h>
+#include <iomanip>
+#include <algorithm>
 
 using namespace std;
 
@@ -208,24 +210,6 @@ long long eisodos_kwdikou(long long pr1)
 }
 /*          */
 /*         */
-int eisodos_meras(int da)
-{
-    while (da < 1 || da > 31)
-    {
-        if (cin.fail())
-        {
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        cout << "Den Ginetai Na Dwseis Auth Thn Mera" << endl;
-        cout << "--------------------------------" << endl;
-        cout << "Ksanadwse " << endl;
-        cin >> da;
-    }
-    return da;
-}
-/*          */
-/*         */
 int eisodos_mhna(int mhn)
 {
     while (mhn < 1 || mhn > 12)
@@ -246,7 +230,7 @@ int eisodos_mhna(int mhn)
 /*         */
 int eisodos_etos(int et)
 {
-    while (et < 2026 || et > 2038)
+    while (et < 2026 || et > 2036)
     {
         if (cin.fail())
         {
@@ -285,11 +269,112 @@ string foo_areskias(string foo)
     else
     {
         cout << "Den Sou Aresei Auto To Proion" << endl;
+        cout << "--------------------------------" << endl;
         return foo;
     }
 }
 /*          */
 /*         */
+int eisodos_meras1(int da)
+{
+    while (cin.fail() || da < 1 || da > 31)
+    {
+        if (cin.fail())
+        {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        }
+        cout << "Den Ginetai Na Dwseis Auth Thn Mera" << endl;
+        cout << "--------------------------------" << endl;
+        cout << "Ksanadwse " << endl;
+        cin >> da;
+    }
+    return da;
+}
+//
+//
+int eisodos_meras2(int da)
+{
+    while (cin.fail() || da < 1 || da > 29)
+    {
+        if (cin.fail())
+        {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        }
+        cout << "Den Ginetai Na Dwseis Auth Thn Mera" << endl;
+        cout << "--------------------------------" << endl;
+        cout << "Ksanadwse " << endl;
+        cin >> da;
+    }
+    return da;
+}
+//
+//
+int eisodos_meras3(int da)
+{
+    while (cin.fail() || da < 1 || da > 30)
+    {
+        if (cin.fail())
+        {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        }
+        cout << "Den Ginetai Na Dwseis Auth Thn Mera" << endl;
+        cout << "--------------------------------" << endl;
+        cout << "Ksanadwse " << endl;
+        cin >> da;
+    }
+    return da;
+}
+//
+//
+int eisodos_meras4(int da)
+{
+    while (cin.fail() || da < 1 || da > 28)
+    {
+        if (cin.fail())
+        {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        }
+        cout << "Den Ginetai Na Dwseis Auth Thn Mera" << endl;
+        cout << "--------------------------------" << endl;
+        cout << "Ksanadwse " << endl;
+        cin >> da;
+    }
+    return da;
+}
+//
+//
+string krathma()
+{
+    string epil;
+    cout << "--------------------------------" << endl;
+    cout << "Thes Na To Krathseis ???" << endl;
+    cout << "--------------------------------" << endl;
+    cout << "N.NAI" << endl;
+    cout << "--------------------------------" << endl;
+    cout << "O.OXI" << endl;
+    cin >> epil;
+    while (epil != "N" && epil != "O")
+    {
+        cout << "Vale Ksana Den Ginetai Na Mhn Epilekseis Kati" << endl;
+        cout << "--------------------------------" << endl;
+        cout << "Thes Na To Krathseis ???" << endl;
+        cout << "--------------------------------" << endl;
+        cout << "N.NAI" << endl;
+        cout << "--------------------------------" << endl;
+        cout << "O.OXI" << endl;
+        cout << "--------------------------------" << endl;
+        cin >> epil;
+    }
+    return epil;
+}
+//
+//
+//
+// MAIN PIO KATW
 int main()
 {
     cout << "KalwsHrthes Sir" << endl;
@@ -386,11 +471,13 @@ int main()
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
         Product_ID = eisodos_kwdikou(Product_ID);
-        if (v1.empty())
+        switch (v1.empty())
         {
+        case true:
             v1.push_back(Product_ID);
-        }
-        else
+            break;
+
+        case false:
         {
             v1.push_back(Product_ID);
             for (int j = 0; j < v1.size() - 1; j++)
@@ -418,19 +505,11 @@ int main()
             cout << "--------------------------------" << endl;
             for (auto it : v1)
                 cout << it << endl;
+            break;
+        }
         }
         // HMEROMHNIA LHKSHS
         cout << "Dwse Hmeromhnia Lhkshs Tou Prointos" << endl;
-        cout << "--------------------------------" << endl;
-        cout << "Dwse Mera Lhkshs" << endl;
-        cout << "--------------------------------" << endl;
-        cin >> day;
-        if (cin.fail())
-        {
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        day = eisodos_meras(day);
         cout << "--------------------------------" << endl;
         cout << "Dwse Mhna Lhkshs" << endl;
         cout << "--------------------------------" << endl;
@@ -451,7 +530,121 @@ int main()
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
         year = eisodos_etos(year);
-        cout << "H Hmeromhnia Lhkshs Tou " << Product_Name << " Einai " << day << "/" << month << "/" << year << endl;
+        cout << "Dwse Mera Lhkshs" << endl;
+        cout << "--------------------------------" << endl;
+        switch (year)
+        {
+        case 2028:
+        case 2032:
+        case 2036:
+        {
+            // ANAFERWMAI STA DYSEKTA ETH
+            switch (month)
+            {
+            case 2:
+                cout << "Vale Mera" << endl;
+                cout << "----------------------" << endl;
+                cin >> day;
+                if (cin.fail())
+                {
+                    cin.clear();
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                }
+                day = eisodos_meras2(day);
+                break;
+
+            case 1:
+            case 3:
+            case 5:
+            case 7:
+            case 8:
+            case 10:
+            case 12:
+                cout << "Vale Mera" << endl;
+                cout << "----------------------" << endl;
+                cin >> day;
+                if (cin.fail())
+                {
+                    cin.clear();
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                }
+                day = eisodos_meras1(day);
+                break;
+
+            default:
+                cout << "Vale Mera" << endl;
+                cout << "----------------------" << endl;
+                cin >> day;
+                if (cin.fail())
+                {
+                    cin.clear();
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                }
+                day = eisodos_meras3(day);
+                break;
+            }
+            break;
+        }
+
+        default:
+        {
+            // DEN ANAFEROMAI STA DYSKETA ETH
+            //
+            //
+            // ANAFERWMAI STA KANONIKA ETH
+            switch (month)
+            {
+            case 2:
+                cout << "Vale Mera" << endl;
+                cout << "----------------------" << endl;
+                cin >> day;
+                if (cin.fail())
+                {
+                    cin.clear();
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                }
+                day = eisodos_meras4(day);
+                break;
+
+            case 1:
+            case 3:
+            case 5:
+            case 7:
+            case 8:
+            case 10:
+            case 12:
+                cout << "Vale Mera" << endl;
+                cout << "----------------------" << endl;
+                cin >> day;
+                if (cin.fail())
+                {
+                    cin.clear();
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                }
+                day = eisodos_meras1(day);
+                break;
+
+            default:
+                cout << "Vale Mera" << endl;
+                cout << "----------------------" << endl;
+                cin >> day;
+                if (cin.fail())
+                {
+                    cin.clear();
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                }
+                day = eisodos_meras3(day);
+                break;
+            }
+            break;
+        }
+        }
+        /*          */
+        /*         */
+        /*        */
+        /*       */
+        /*      */
+        cout << "H Hmeromhnia Lhkshs Tou Proiontos: " << Product_Name << " Einai " << day << "/" << month << "/" << year << endl;
         cout << "--------------------------------" << endl;
         cout << "To Proion Pou Kataxwrhses Dhladh To " << Product_Name << " Sou Aresei???" << endl;
         cout << "--------------------------------" << endl;
@@ -469,8 +662,6 @@ int main()
         } while (areskia == "O");
         areskia = foo_areskias(areskia);
         cout << "--------------------------------" << endl;
-        cout << "Vale Apanthsh An Sou Aresei Loulh " << areskia << endl;
-        cout << "--------------------------------" << endl;
         //
         //
         /*THELW NA FTIAXW TO ANTIKEIMENO*/
@@ -481,12 +672,6 @@ int main()
         cout << "Apothikevw Ta Antikeimena Se Ena Vector" << endl;
         VECTOROUKOS.push_back(BK);
     }
-    //
-    //
-    /*NA EMFANISW TA PROINTA APO TO VECTOR*/
-    for (int x = 0; x < VECTOROUKOS.size(); x++)
-        cout << VECTOROUKOS[x] << endl;
-
     // Apo To Windows API Pernw Thn Hmeromhnia Pou Xrhsimopoiw Thn Efarmogh Ara Auth Pou Kataxwrw Ta Proionta
     SYSTEMTIME st;
     GetLocalTime(&st);
@@ -494,5 +679,351 @@ int main()
     cout << "H Hmeromina Pou Kataxwreises Ta Prointa Einai :" << endl;
     cout << st.wDay << "/" << st.wMonth << "/" << st.wYear << endl;
     cout << "--------------------------------" << endl;
+    //
+    //
+    /*NA EMFANISW TA PROINTA APO TO VECTOR*/
+    int diafora;
+    int epomenos = st.wMonth + 1;
+    string d;
+    for (int x = 0; x < VECTOROUKOS.size(); x++)
+    {
+        if (VECTOROUKOS[x].get_year() != 2028 && VECTOROUKOS[x].get_year() != 2032 && VECTOROUKOS[x].get_year() != 2036) // PREPEI NA TO TSEKARW META
+        {
+            cout << "To Etos Tou Proiontos Den Einai Dysekto" << endl;
+            cout << "----------------------" << endl;
+            if (st.wYear == VECTOROUKOS[x].get_year())
+            {
+                diafora = VECTOROUKOS[x].get_day() - st.wDay;
+                if (st.wMonth == VECTOROUKOS[x].get_month())
+                {
+                    if (diafora == 2)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (diafora > 2)
+                    {
+                        cout << "Ayto To Proion Einai Komple Exeis Xrono Akomh Na To Katanwlwseis " << endl;
+                    }
+                    else
+                    {
+                        // Praktika Lew Ston Xrhsth Oti Exei Lhksei To Proion
+                        cout << "Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                }
+                else if ((st.wMonth == 1 || st.wMonth == 3 || st.wMonth == 5 || st.wMonth == 7 || st.wMonth == 8 || st.wMonth == 10) && VECTOROUKOS[x].get_month() == epomenos)
+                {
+                    cout << "Anaferomai Stous Mhnes Me 31 Meres " << endl;
+                    if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 2)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else
+                    {
+                        cout << "Eisai Kala Broski" << endl;
+                    }
+                }
+                else if ((st.wMonth == 4 || st.wMonth == 6 || st.wMonth == 9 || st.wMonth == 11) && VECTOROUKOS[x].get_month() == epomenos)
+                {
+                    cout << "Anaferomai Stous Mhnes Me 30 Meres " << endl;
+                    if (st.wDay == 29 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 2)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else
+                    {
+                        cout << "Eisai Kala Brrrr" << endl;
+                    }
+                }
+                else if ((st.wMonth == 2) && VECTOROUKOS[x].get_month() == epomenos)
+                {
+                    // ARA TO ETOS DEN EINAI DISEKTO
+                    if (st.wDay == 27 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 28 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 28 && VECTOROUKOS[x].get_day() == 2)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else
+                    {
+                        cout << "Eisai Kala Loski" << endl;
+                    }
+                }
+                else
+                {
+                    cout << "Den Eisai Kample Mprokoloko" << endl;
+                }
+            }
+            else if (st.wYear > VECTOROUKOS[x].get_year())
+            {
+                cout << "Mpro Exei Lhksei" << endl;
+                string ch = krathma();
+                if (ch == "O")
+                    VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+            }
+            else if (VECTOROUKOS[x].get_year() == st.wYear + 1)
+            {
+                if ((st.wMonth == 12) && VECTOROUKOS[x].get_month() == 1)
+                {
+                    if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 2)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else
+                    {
+                        cout << "Eisai Kala Loco" << endl;
+                    }
+                }
+                else
+                {
+                    cout << "Eisai Kala" << endl;
+                }
+            }
+            else if (VECTOROUKOS[x].get_year() > st.wYear + 1)
+            {
+                cout << "Mplant Eisai Polu Komple" << endl;
+            }
+        }
+        else
+        {
+            cout << "Den Exei Erthei Akomh To Etos Lhjhs Tou Proiontos Eisai Kala Alani" << endl;
+            if (st.wYear == VECTOROUKOS[x].get_year())
+            {
+                diafora = VECTOROUKOS[x].get_day() - st.wDay;
+                if (st.wMonth == VECTOROUKOS[x].get_month())
+                {
+                    if (diafora == 2)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (diafora > 2)
+                    {
+                        cout << "Ayto To Proion Einai Komple Exeis Xrono Akomh Na To Katanwlwseis " << endl;
+                    }
+                    else
+                    {
+                        // Praktika Lew Ston Xrhsth Oti Exei Lhksei To Proion
+                        cout << "Exei Lhksei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                }
+                else
+                {
+                    if ((st.wMonth == 1 || st.wMonth == 3 || st.wMonth == 5 || st.wMonth == 7 || st.wMonth == 8 || st.wMonth == 10) && VECTOROUKOS[x].get_month() == epomenos)
+                    {
+                        cout << "Anaferomai Stous Mhnes Me 31 Meres " << endl;
+                        if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 2)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else
+                        {
+                            cout << "Eisai Kala" << endl;
+                        }
+                    }
+                    else if ((st.wMonth == 4 || st.wMonth == 6 || st.wMonth == 9 || st.wMonth == 11) && VECTOROUKOS[x].get_month() == epomenos)
+                    {
+                        cout << "Anaferomai Stous Mhnes Me 30 Meres " << endl;
+                        if (st.wDay == 29 && VECTOROUKOS[x].get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 2)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else
+                        {
+                            cout << "Eisai Kala" << endl;
+                        }
+                    }
+                    else if ((st.wMonth == 2) && VECTOROUKOS[x].get_month() == epomenos)
+                    {
+                        if (st.wDay == 28 && VECTOROUKOS[x].get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else if (st.wDay == 29 && VECTOROUKOS[x].get_day() == 1)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else if (st.wDay == 29 && VECTOROUKOS[x].get_day() == 2)
+                        {
+                            cout << "Mpratani Mou Lhgei" << endl;
+                            string ch = krathma();
+                            if (ch == "O")
+                                VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                        }
+                        else
+                        {
+                            cout << "Eisai Kala" << endl;
+                        }
+                    }
+                    else
+                    {
+                        cout << "Eisai Kample Mprokoloko" << endl;
+                    }
+                }
+            }
+            else if (st.wYear > VECTOROUKOS[x].get_year())
+            {
+                cout << "Mpro Exei Lhksei" << endl;
+                string ch = krathma();
+                if (ch == "O")
+                    VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+            }
+            else if (VECTOROUKOS[x].get_year() == st.wYear + 1)
+            {
+                if ((st.wMonth == 12) && VECTOROUKOS[x].get_month() == 1)
+                {
+                    if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 1)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 2)
+                    {
+                        cout << "Mpratani Mou Lhgei" << endl;
+                        string ch = krathma();
+                        if (ch == "O")
+                            VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    }
+                    else
+                    {
+                        cout << "Eisai Kala Loco" << endl;
+                    }
+                }
+                else
+                {
+                    cout << "Eisai Kala" << endl;
+                }
+            }
+            else if (VECTOROUKOS[x].get_year() > st.wYear + 1)
+            {
+                cout << "Mplant Eisai Polu Komple" << endl;
+            }
+        }
+    }
     return 0;
 }
