@@ -11,7 +11,7 @@ using namespace std;
 // CLASSH
 class APP
 {
-private:
+protected:
     string Product_Name, areskia;
     long long Product_ID;
     double Weight, Calories, Proteins;
@@ -105,7 +105,22 @@ public:
         return Product_ID;
     }
 };
+/*          */
+/*         */
+// 2H KLASSH
+class DILIS : public APP
+{
+private:
+    long long Product_ID2;
+
+public:
+    DILIS(string P_R, string ar, double Wght, double Clrs, double Prtn, int da, int mo, int ye, long long chv) : APP(P_R, ar, Wght, Clrs, Prtn, da, mo, ye, chv), Product_ID2(0) {}
+    void ELEGXOS_ID();
+};
 /*Kommati Sunarthsewn*/
+/*          */
+/*         */
+
 /*          */
 /*         */
 string epep(string epep)
@@ -497,7 +512,7 @@ int main()
                         }
                         Product_ID = eisodos_kwdikou(Product_ID);
                         v1.push_back(Product_ID);
-                        j = 0;
+                        j = -1;
                     }
                 }
             }
