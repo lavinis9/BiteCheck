@@ -108,15 +108,10 @@ public:
 /*          */
 /*         */
 // 2H KLASSH
-class DILIS : public APP
-{
-private:
-    long long Product_ID2;
 
-public:
-    DILIS(string P_R, string ar, double Wght, double Clrs, double Prtn, int da, int mo, int ye, long long chv) : APP(P_R, ar, Wght, Clrs, Prtn, da, mo, ye, chv), Product_ID2(0) {}
-    void ELEGXOS_ID();
-};
+
+
+
 /*Kommati Sunarthsewn*/
 /*          */
 /*         */
