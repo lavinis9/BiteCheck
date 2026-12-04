@@ -716,7 +716,10 @@ int main()
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (diafora > 2)
                     {
@@ -728,7 +731,10 @@ int main()
                         cout << "Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                 }
                 else if ((st.wMonth == 1 || st.wMonth == 3 || st.wMonth == 5 || st.wMonth == 7 || st.wMonth == 8 || st.wMonth == 10) && VECTOROUKOS[x].get_month() == epomenos)
@@ -739,21 +745,30 @@ int main()
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 1)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 2)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else
                     {
@@ -768,21 +783,30 @@ int main()
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 1)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 2)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else
                     {
@@ -797,21 +821,30 @@ int main()
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 28 && VECTOROUKOS[x].get_day() == 1)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 28 && VECTOROUKOS[x].get_day() == 2)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else
                     {
@@ -828,7 +861,10 @@ int main()
                 cout << "Mpro Exei Lhksei" << endl;
                 string ch = krathma();
                 if (ch == "O")
+                {
                     VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    x--;
+                }
             }
             else if (VECTOROUKOS[x].get_year() == st.wYear + 1)
             {
@@ -839,21 +875,30 @@ int main()
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 1)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 2)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else
                     {
@@ -883,7 +928,10 @@ int main()
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (diafora > 2)
                     {
@@ -895,7 +943,10 @@ int main()
                         cout << "Exei Lhksei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                 }
                 else
@@ -908,21 +959,30 @@ int main()
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else
                         {
@@ -937,21 +997,30 @@ int main()
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else if (st.wDay == 30 && VECTOROUKOS[x].get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else
                         {
@@ -965,21 +1034,30 @@ int main()
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else if (st.wDay == 29 && VECTOROUKOS[x].get_day() == 1)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else if (st.wDay == 29 && VECTOROUKOS[x].get_day() == 2)
                         {
                             cout << "Mpratani Mou Lhgei" << endl;
                             string ch = krathma();
                             if (ch == "O")
+                            {
                                 VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                                x--;
+                            }
                         }
                         else
                         {
@@ -997,7 +1075,10 @@ int main()
                 cout << "Mpro Exei Lhksei" << endl;
                 string ch = krathma();
                 if (ch == "O")
+                {
                     VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                    x--;
+                }
             }
             else if (VECTOROUKOS[x].get_year() == st.wYear + 1)
             {
@@ -1008,21 +1089,30 @@ int main()
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 1)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else if (st.wDay == 31 && VECTOROUKOS[x].get_day() == 2)
                     {
                         cout << "Mpratani Mou Lhgei" << endl;
                         string ch = krathma();
                         if (ch == "O")
+                        {
                             VECTOROUKOS.erase(VECTOROUKOS.begin() + x);
+                            x--;
+                        }
                     }
                     else
                     {
