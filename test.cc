@@ -13,13 +13,13 @@ class APP
 {
 protected:
     string Product_Name, areskia;
-    long long Product_ID;
+    string Product_ID;
     double Weight, Calories, Proteins;
     int day, month, year;
 
 public:
     /*Ftiaxnw me ton constructora to proion*/
-    APP(string P_R, string ar, double Wght, double Clrs, double Prtn, int da, int mo, int ye, long long chv)
+    APP(string P_R, string ar, double Wght, double Clrs, double Prtn, int da, int mo, int ye, string chv)
     {
         Product_Name = P_R;
         areskia = ar;
@@ -100,7 +100,7 @@ public:
     }
     /*       */
     /*      */
-    long long get_id()
+    string get_id()
     {
         return Product_ID;
     }
@@ -108,9 +108,6 @@ public:
 /*          */
 /*         */
 // 2H KLASSH
-
-
-
 
 /*Kommati Sunarthsewn*/
 /*          */
@@ -148,63 +145,31 @@ double metatroph_varous(string *ep, double *wht)
 }
 /*          */
 /*         */
-double eisodos_varous(double wh)
+// TO KANW ME TEMPLATE SUNARTHSEIS GIA NA GLITWSW XRONO ME TA DATA TYPES
+template <typename T>
+
+T vasikos_elegxos(T vasikos)
 {
-    while (wh <= 0)
+    while (vasikos <= 0)
     {
         if (cin.fail())
         {
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
-        cout << "Ksanavale Varos" << endl;
+        cout << "Ksanavale Loco" << endl;
         cout << "--------------------" << endl;
-        cout << " Thelw Thetiko Kai Oxi Iso Me 0 Varos 'H Arnhtiko Varos" << endl;
-        cin >> wh;
+        cout << " Thelw Thetikh Kai Oxi Ish Me 0 Timhs Kai Na Mhn Arxizei Me Gramma" << endl;
+        cin >> vasikos;
     }
-    return wh;
+    return vasikos;
 }
 /*          */
 /*         */
-double eisodos_thermidwn(double cl)
+// EEEEEE
+/*string eisodos_kwdikou(string pr1)
 {
-    while (cl <= 0)
-    {
-        if (cin.fail())
-        {
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        cout << "Ksanavale Thermides" << endl;
-        cout << "--------------------" << endl;
-        cout << " Thelw Thetiko Kai Oxi Iso Me 0 Arithmo Thermidwn 'H Arnhtikes Thermides" << endl;
-        cin >> cl;
-    }
-    return cl;
-}
-/*          */
-/*         */
-double eisodos_proteinwn(double pr)
-{
-    while (pr <= 0)
-    {
-        if (cin.fail())
-        {
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        cout << "Ksanavale Proteines" << endl;
-        cout << "--------------------" << endl;
-        cout << " Thelw Thetiko Kai Oxi Iso Me 0 Arithmo Prwteinwn 'H Arnhtikes Prwteines" << endl;
-        cin >> pr;
-    }
-    return pr;
-}
-/*          */
-/*         */
-long long eisodos_kwdikou(long long pr1)
-{
-    while (pr1 <= 0)
+    while (pr1 0)
     {
         if (cin.fail())
         {
@@ -217,7 +182,7 @@ long long eisodos_kwdikou(long long pr1)
         cin >> pr1;
     }
     return pr1;
-}
+}*/
 /*          */
 /*         */
 int eisodos_mhna(int mhn)
@@ -390,9 +355,9 @@ int main()
     cout << "KalwsHrthes Sir" << endl;
     int count, day, month, year;
     string Product_Name, areskia;
-    long long Product_ID;
+    string Product_ID;
     double Weight, Calories, Proteins;
-    vector<long long> v1;    // Dhlwsh Vector Gia Monadikothta Kwdikou
+    vector<string> v1;       // Dhlwsh Vector Gia Monadikothta Kwdikou
     vector<APP> VECTOROUKOS; // Dhlwsh Vector Gia Apothikeysh Twn Antikeimenwn
     cout << "Posa Prointa Theleis Na Eisageis???" << endl;
     cout << "-----------------------------------" << endl;
@@ -432,7 +397,7 @@ int main()
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
-        Weight = eisodos_varous(Weight);
+        Weight = vasikos_elegxos(Weight);
         cout << "--------------------------------" << endl;
         cout << "Se Ti Monada Metrhshs Einai To Varos Tou Prointos?(Epilexe A eite B eite C)" << endl;
         cout << "--------------------------------" << endl;
@@ -456,7 +421,7 @@ int main()
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
-        Calories = eisodos_thermidwn(Calories);
+        Calories = vasikos_elegxos(Calories);
         cout << "--------------------------------" << endl;
         cout << "Dwse Proitenes Gia To Proion Ypoxrewtika Megaluteres Tou 0" << endl;
         cin >> Proteins;
@@ -465,7 +430,8 @@ int main()
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
-        Proteins = eisodos_proteinwn(Proteins);
+        Proteins = vasikos_elegxos(Proteins);
+        cin.ignore(numeric_limits<streamsize>::max(), '\n');
         cout << "--------------------------------" << endl;
         /*Twra Pame Na Ftiaxoume Tis Eisodous Gia To Product_ID Kai To Expiration Date
         O kwdikos thelw na einai monadikos
@@ -473,14 +439,7 @@ int main()
         /*EISAGWGH MONADIKOU KWDIKOU PROIONTOS Product_Id*/
         cout << "Dwse Kwdiko Proiontos Prosoxh Prepei Na Einai Monadikos" << endl;
         cout << "--------------------------------" << endl;
-        cout << " Thelw Thetiko Kai Oxi Iso Me 0 Kwdiko Prointos 'H Arnhtiko Kwdiko Proionos 'H NA PERIEXEI GRAMMATA" << endl;
-        cin >> Product_ID;
-        if (cin.fail())
-        {
-            cin.clear();
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-        }
-        Product_ID = eisodos_kwdikou(Product_ID);
+        getline(cin, Product_ID);
         switch (v1.empty())
         {
         case true:
@@ -499,13 +458,7 @@ int main()
                         cout << "Ksanavale Kwdiko Den Einai Monadikos" << endl;
                         cout << "--------------------------------" << endl;
                         v1.erase(v1.begin() + k);
-                        cin >> Product_ID;
-                        if (cin.fail())
-                        {
-                            cin.clear();
-                            cin.ignore(numeric_limits<streamsize>::max(), '\n');
-                        }
-                        Product_ID = eisodos_kwdikou(Product_ID);
+                        getline(cin, Product_ID);
                         v1.push_back(Product_ID);
                         j = -1;
                     }
@@ -544,6 +497,7 @@ int main()
         cout << "--------------------------------" << endl;
         switch (year)
         {
+        case 2024:
         case 2028:
         case 2032:
         case 2036:
